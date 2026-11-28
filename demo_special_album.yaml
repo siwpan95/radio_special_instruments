@@ -21,27 +21,27 @@ instrument_pool:
   - name: 小提琴独奏
     role: melody
     engine: sampler
-    sample_path: G:/music/radio_special_instruments/VSCO-2-CE-master/VSCO-2-CE-master/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_f.wav
+    sample_path: VSCO-2-CE-master/VSCO-2-CE-master/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_f.wav
     volume: 0.8
   - name: 大提琴组
     role: bass
     engine: sampler
-    sample_path: G:/music/radio_special_instruments/VSCO-2-CE-master/VSCO-2-CE-master/Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav
+    sample_path: VSCO-2-CE-master/VSCO-2-CE-master/Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav
     volume: 0.75
   - name: 小号
     role: melody
     engine: sampler
-    sample_path: G:/music/radio_special_instruments/VSCO-2-CE-master/VSCO-2-CE-master/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_C3_v1_rr1.wav
+    sample_path: VSCO-2-CE-master/VSCO-2-CE-master/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_C3_v1_rr1.wav
     volume: 0.7
   - name: 竖琴
     role: chord
     engine: sampler
-    sample_path: G:/music/radio_special_instruments/VSCO-2-CE-master/VSCO-2-CE-master/Strings/Harp/KSHarp_A2_mf.wav
+    sample_path: VSCO-2-CE-master/VSCO-2-CE-master/Strings/Harp/KSHarp_A2_mf.wav
     volume: 0.65
   - name: 沙锤
     role: drum
     engine: sampler
-    sample_path: G:/music/radio_special_instruments/world_percussion/world-percussion-main/samples/EggShaker/slow_01.wav
+    sample_path: world_percussion/world-percussion-main/samples/EggShaker/slow_01.wav
     volume: 0.6
   # ── 合成器补充（节奏 + 铺底）──
   - name: 合成鼓组

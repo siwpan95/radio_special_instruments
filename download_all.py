@@ -218,7 +218,7 @@ def write_index():
         '  - name: 民族手鼓',
         '    role: drum',
         '    engine: sampler',
-        '    sample_path: G:/music/radio_special_instruments/world_percussion/samples/darbuka_tak.wav',
+        '    sample_path: world_percussion/samples/darbuka_tak.wav',
         '    volume: 0.8',
         '```',
     ]), encoding="utf-8")
