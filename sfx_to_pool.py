@@ -6,9 +6,13 @@ import shutil
 import sys
 
 ROOT = Path(__file__).resolve().parent
-# 外部输入目录（sfx 下载器的产出）。本机该路径当前不存在，可用环境变量 SFX_OUTPUT 覆盖。
-SFX_OUTPUT = Path(os.environ.get("SFX_OUTPUT", ROOT / "sfx_output"))  # 12-Factor：env 覆盖，缺省回落到仓内目录（旧缺省外置盘已移除）
-# 2026-10-26 迁入 G:\repos\radio_special_instruments 后改为脚本相对路径（旧址 G:\music\... 已不存在）
+# 外部输入目录（sfx 下载器的产出）——必需配置，fail fast：不设就报错退出，
+# 不给缺省（12-Factor：默认值只用于真正安全的场景；空输入目录会让脚本静默空转）。
+_sfx_env = os.environ.get("SFX_OUTPUT", "").strip()
+if not _sfx_env:
+    sys.exit("错误：请先设置环境变量 SFX_OUTPUT（指向 sfx 下载器的产出目录）再运行本脚本")
+SFX_OUTPUT = Path(_sfx_env)
+# 2026-10-26 迁入发布区后改为脚本相对路径（旧址外置盘已不存在）
 POOL_DIR = ROOT / "sfx_downloads"
 POOL_YAML = ROOT / "instrument_pool.yaml"
 
