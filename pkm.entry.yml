@@ -1,0 +1,12 @@
+# 知识资产声明 —— radio_special_instruments 仓（S4 收尾：最小声明，README 即唯一资产）
+schema: pkm/entry/v0
+repo: radio_special_instruments
+role: 特殊乐器采样包库（CC0 等），含下载与乐器池生成脚本。
+owner: SIWPAN
+assets:
+  - path: README.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
